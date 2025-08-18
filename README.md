@@ -208,7 +208,7 @@
         <p><strong>Fase final: Presentación de mi proyecto en una página Web</strong></p>
         <p>Durante los módulos 22 y 23 se implementó el uso de las tecnologías emergentes para mejorar los procesos de un proyecto que busca dar solución a un problema específico en mi entorno.</p>
         <p>Como cierre, se presenta este sitio web y un video explicativo en el que comparto la experiencia y resultados obtenidos.</p>
-        <a href="https://drive" target="_blank" class="descargar">Descargar Semana 4</a>
+        <a href="https://drive.google.com/drive/folders/1II8sfYHEiaVahaYYeqcUqWWKxT8w3w7I?usp=sharing" target="_blank" class="descargar">Descargar Semana 4</a>
 
          <!-- Infografía Semana 3 -->
         <h3>Infografía: Diseño de páginas Web</h3>
@@ -226,7 +226,7 @@
     <h2>Referencias</h2>
     <div class="contenido">
         <p><strong>1</strong></p>
-        <p></p>
+        <p>https://sl.bing.net/hmKYABEUpzM</p>
         <p></p>
         
     </div>
